@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Prompt Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 AI Image Prompt Generator</h1>
+            <p class="subtitle">Create detailed, structured prompts for AI image generation</p>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="form-section">
+                <form id="promptForm">
+                    <div class="form-group">
+                        <label for="subject">
+                            <span class="label-title">1. Subject</span>
+                            <span class="label-hint">Describe appearance, clothing, pose, expression</span>
+                        </label>
+                        <textarea id="subject" name="subject" rows="3" placeholder="e.g., A young woman with long auburn hair, wearing a flowing blue dress, standing with arms outstretched, joyful expression"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="composition">
+                            <span class="label-title">2. Composition</span>
+                            <span class="label-hint">Camera angle, framing, arrangement (centered, rule of thirds, close-up, etc.)</span>
+                        </label>
+                        <textarea id="composition" name="composition" rows="3" placeholder="e.g., Medium shot, rule of thirds composition, subject slightly off-center to the right, foreground with flowers, mountains in background"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="style">
+                            <span class="label-title">3. Style</span>
+                            <span class="label-hint">Art style (realistic, cartoon, digital painting, cyberpunk, etc.)</span>
+                        </label>
+                        <textarea id="style" name="style" rows="2" placeholder="e.g., Digital painting, semi-realistic with soft brush strokes, inspired by Studio Ghibli"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lighting">
+                            <span class="label-title">4. Lighting</span>
+                            <span class="label-hint">Lighting conditions and direction</span>
+                        </label>
+                        <textarea id="lighting" name="lighting" rows="2" placeholder="e.g., Soft golden hour lighting from the left, warm rim light, gentle shadows"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="color">
+                            <span class="label-title">5. Color</span>
+                            <span class="label-hint">Key colors or overall palette</span>
+                        </label>
+                        <textarea id="color" name="color" rows="2" placeholder="e.g., Warm color palette with oranges, pinks, and soft purples, touches of turquoise"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mood">
+                            <span class="label-title">6. Mood</span>
+                            <span class="label-hint">Emotional tone or atmosphere</span>
+                        </label>
+                        <textarea id="mood" name="mood" rows="2" placeholder="e.g., Peaceful and whimsical, dreamlike atmosphere, sense of freedom and joy"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">
+                            <span class="label-title">7. Details</span>
+                            <span class="label-hint">Unique features or elements to include/avoid</span>
+                        </label>
+                        <textarea id="details" name="details" rows="3" placeholder="e.g., Include: butterflies floating around, intricate lace patterns on dress, sparkles in the air. Avoid: dark colors, harsh lines"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="context">
+                            <span class="label-title">8. Context</span>
+                            <span class="label-hint">Setting, time period, environment, background story</span>
+                        </label>
+                        <textarea id="context" name="context" rows="3" placeholder="e.g., Fantasy meadow at sunset, otherworldly realm where magic is visible, timeless fairy tale setting"></textarea>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit" class="btn btn-primary">Generate Prompt</button>
+                        <button type="button" id="clearBtn" class="btn btn-secondary">Clear All</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="output-section" id="outputSection">
+                <div class="output-header">
+                    <h2>Generated Prompt</h2>
+                    <button id="copyBtn" class="btn btn-copy">Copy to Clipboard</button>
+                </div>
+                <div id="outputPrompt" class="output-prompt">
+                    <p class="empty-state">Fill in the form and click "Generate Prompt" to create your AI image prompt.</p>
+                </div>
+                <div id="copyFeedback" class="copy-feedback">Copied to clipboard!</div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with the 8-Element Prompting Structure for optimal AI image generation results</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
